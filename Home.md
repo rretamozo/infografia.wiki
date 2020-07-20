@@ -1,0 +1,1 @@
+pagina temporal para infografia
